@@ -1,4 +1,4 @@
-# 🚗 CarWise PK: Used Car Price Prediction & Deal Detection
+# CarWise PK: Used Car Price Prediction & Deal Detection
 
 A complete machine learning project that predicts the fair market price of a used car in Pakistan and tells you whether a seller's asking price is a good deal. It is trained on real PakWheels listings and comes with an easy web app built with Gradio.
 
@@ -108,14 +108,6 @@ A Gradio app lets you enter the car details and asking price, then shows the pre
 **Suzuki Alto 2024**
 
 ![Suzuki Alto test](Test_Images/Test_Suzuki_alto.png)
-
-**Suzuki Mehran**
-
-![Suzuki Mehran test](Test_Images/Test_Suzuki_mehran.png)
-
-**Toyota Corolla Altis 2014**
-
-![Toyota Corolla Altis test](Test_Images/Test_toyota_altis.png)
 
 **Sample test of 10 different cars**
 
@@ -326,6 +318,7 @@ Includes:
 
 **Faizan Tariq**
 Computer Science Graduate, Air University, Islamabad
+
 AI/ML Engineer and Software Developer
 
 📄 **License**
